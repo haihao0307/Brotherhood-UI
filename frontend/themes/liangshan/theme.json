@@ -1,0 +1,697 @@
+{
+  "name": "liangshan",
+  "label": "梁山主题",
+  "assets": {
+    "bg": {
+      "png": "/static/themes/liangshan/bg.png"
+    },
+    "spritesheets": {
+      "flag": {
+        "png": "/static/themes/liangshan/props/main/flag-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 8,
+        "frameRate": 4
+      },
+      "lantern_1": {
+        "png": "/static/themes/liangshan/props/main/lantern_1-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 2
+      },
+      "lantern_2": {
+        "png": "/static/themes/liangshan/props/main/lantern_2-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 2
+      },
+      "red_candle": {
+        "png": "/static/themes/liangshan/props/main/red_candle.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 7,
+        "frameRate": 4
+      },
+      "fire_pit": {
+        "png": "/static/themes/liangshan/props/main/fire_pit-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 9,
+        "frameRate": 5
+      },
+      "standing_lamp_shen": {
+        "png": "/static/themes/liangshan/props/main/standing_lamp_shen-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 4
+      },
+      "standing_lamp_yi": {
+        "png": "/static/themes/liangshan/props/main/standing_lamp_yi-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 4
+      },
+      "standing_lamp_yong": {
+        "png": "/static/themes/liangshan/props/main/standing_lamp_yong-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 4
+      },
+      "standing_lamp_zhong": {
+        "png": "/static/themes/liangshan/props/main/standing_lamp_zhong-spritesheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 6,
+        "frameRate": 4
+      }
+    }
+  },
+  "hero": {
+    "role": "songjiang",
+    "scale": 0.84,
+    "origin": {
+      "x": 0.5,
+      "y": 1.0
+    }
+  },
+  "stateFlow": {
+    "minIdleMs": 900,
+    "minChildSceneMs": 2600,
+    "minHandoffMs": 900
+  },
+  "mainHero": {
+    "id": "songjiang",
+    "label": "宋江",
+    "role": "songjiang",
+    "scale": 0.84,
+    "origin": {
+      "x": 0.5,
+      "y": 1.0
+    },
+    "states": {
+      "idle": {
+        "png": "/static/themes/liangshan/songjiang_idle-spritesheet.png",
+        "frameWidth": 682,
+        "frameHeight": 669,
+        "frames": 17,
+        "frameRate": 4,
+        "scale": 0.285
+      },
+      "idle_a": {
+        "png": "/static/themes/liangshan/songjiang_idle-spritesheet.png",
+        "frameWidth": 682,
+        "frameHeight": 669,
+        "frames": 17,
+        "frameRate": 4,
+        "scale": 0.285
+      },
+      "idle_b": {
+        "png": "/static/themes/liangshan/songjiang_idle_b-spritesheet.png",
+        "frameWidth": 933,
+        "frameHeight": 933,
+        "frames": 9,
+        "frameRate": 3,
+        "scale": 0.204
+      }
+    }
+  },
+  "supportHeroes": {
+    "wuyong": {
+      "label": "吴用",
+      "role": "wuyong",
+      "scale": 0.285,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 140,
+      "states": {
+        "idle": {
+          "png": "/static/themes/liangshan/wuyong_idle-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.744
+        },
+        "walking": {
+          "png": "/static/themes/liangshan/wuyong_walking-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 33,
+          "frameRate": 8,
+          "scale": 0.744
+        },
+        "writing": {
+          "png": "/static/themes/liangshan/wuyong_writing-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 33,
+          "frameRate": 8,
+          "scale": 0.744
+        }
+      }
+    },
+    "sunerniang": {
+      "label": "孫二娘",
+      "role": "sunerniang",
+      "scale": 0.285,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 140,
+      "states": {
+        "idle": {
+          "png": "/static/themes/liangshan/sunerniang_idle-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.744
+        },
+        "walking": {
+          "png": "/static/themes/liangshan/sunerniang_walking-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.744
+        },
+        "researching": {
+          "png": "/static/themes/liangshan/sunerniang_researching-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.744
+        }
+      }
+    },
+    "wusong": {
+      "label": "武松",
+      "role": "wusong",
+      "scale": 0.285,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 140,
+      "states": {
+        "idle": {
+          "png": "/static/themes/liangshan/wusong_idle-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.734
+        },
+        "walking": {
+          "png": "/static/themes/liangshan/wusong_walking-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.734
+        },
+        "executing": {
+          "png": "/static/themes/liangshan/wusong_executing-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.734
+        }
+      }
+    },
+    "linchong": {
+      "label": "林冲",
+      "role": "linchong",
+      "scale": 0.285,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 140,
+      "states": {
+        "idle": {
+          "png": "/static/themes/liangshan/linchong_idle-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 47,
+          "frameRate": 8,
+          "scale": 0.779
+        },
+        "walking": {
+          "png": "/static/themes/liangshan/linchong_walking-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.779
+        },
+        "syncing": {
+          "png": "/static/themes/liangshan/linchong_syncing-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.779
+        }
+      }
+    },
+    "luzhishen": {
+      "label": "鲁智深",
+      "role": "luzhishen",
+      "scale": 0.285,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 140,
+      "states": {
+        "idle": {
+          "png": "/static/themes/liangshan/luzhishen_idle-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.758
+        },
+        "walking": {
+          "png": "/static/themes/liangshan/luzhishen_walking-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 16,
+          "frameRate": 8,
+          "scale": 0.758
+        },
+        "error": {
+          "png": "/static/themes/liangshan/luzhishen_error-spritesheet.png",
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "frames": 33,
+          "frameRate": 8,
+          "scale": 0.758
+        }
+      }
+    }
+  },
+  "mainScene": {
+    "background": {
+      "png": "/static/themes/liangshan/bg.png"
+    },
+    "propsRoot": "props/main",
+    "handoff": {
+      "targetScale": 1.04,
+      "dimAlpha": 0.62
+    },
+    "supportRoaming": {
+      "enabled": true,
+      "startAfterInitialSeed": true,
+      "pauseDuringBubble": true,
+      "startDelayMs": [
+        600,
+        2600
+      ],
+      "pauseMs": [
+        900,
+        2600
+      ],
+      "speedPxPerSec": [
+        22,
+        42
+      ],
+      "reachThresholdPx": 8,
+      "edgePaddingPx": 84,
+      "innerPaddingPx": 34,
+      "minLaneWidthPx": 110,
+      "yUpPx": 14,
+      "yDownPx": 18,
+      "minTargetSeparationPx": 105
+    },
+    "cast": {
+      "songjiang": {
+        "x": 640,
+        "y": 690,
+        "animationState": "idle_a",
+        "depth": 240
+      },
+      "wuyong": {
+        "x": 120,
+        "y": 548,
+        "animationState": "idle",
+        "depth": 180
+      },
+      "sunerniang": {
+        "x": 315,
+        "y": 548,
+        "animationState": "idle",
+        "depth": 181
+      },
+      "wusong": {
+        "x": 500,
+        "y": 548,
+        "animationState": "idle",
+        "depth": 182
+      },
+      "linchong": {
+        "x": 820,
+        "y": 548,
+        "animationState": "idle",
+        "depth": 181
+      },
+      "luzhishen": {
+        "x": 1020,
+        "y": 548,
+        "animationState": "idle",
+        "depth": 183
+      }
+    }
+  },
+  "subscenes": {
+    "researching": {
+      "background": {
+        "png": "/static/themes/liangshan/subscenes/sunerniang_researching/bg.png"
+      },
+      "propsRoot": "subscenes/sunerniang_researching/props",
+      "actorId": "sunerniang",
+      "animationState": "researching",
+      "x": 620,
+      "y": 465,
+      "depth": 220,
+      "handoffDurationMs": 1500,
+      "objects": []
+    },
+    "writing": {
+      "background": {
+        "png": "/static/themes/liangshan/subscenes/wuyong_writing/bg.png"
+      },
+      "propsRoot": "subscenes/wuyong_writing/props",
+      "actorId": "wuyong",
+      "animationState": "writing",
+      "x": 840,
+      "y": 520,
+      "depth": 220,
+      "handoffDurationMs": 1700,
+      "objects": []
+    },
+    "executing": {
+      "background": {
+        "png": "/static/themes/liangshan/subscenes/wusong_executing/bg.png"
+      },
+      "propsRoot": "subscenes/wusong_executing/props",
+      "actorId": "wusong",
+      "animationState": "executing",
+      "x": 370,
+      "y": 510,
+      "depth": 220,
+      "handoffDurationMs": 1800,
+      "objects": []
+    },
+    "syncing": {
+      "background": {
+        "png": "/static/themes/liangshan/subscenes/linchong_syncing/bg.png"
+      },
+      "propsRoot": "subscenes/linchong_syncing/props",
+      "actorId": "linchong",
+      "animationState": "syncing",
+      "x": 240,
+      "y": 680,
+      "depth": 220,
+      "handoffDurationMs": 1600,
+      "objects": []
+    },
+    "error": {
+      "background": {
+        "png": "/static/themes/liangshan/subscenes/luzhishen_error/bg.png"
+      },
+      "propsRoot": "subscenes/luzhishen_error/props",
+      "actorId": "luzhishen",
+      "animationState": "error",
+      "x": 580,
+      "y": 350,
+      "depth": 220,
+      "handoffDurationMs": 1800,
+      "objects": []
+    }
+  },
+  "effects": {
+    "syncing": {
+      "tint": "0x66ccff",
+      "shake": 0.0,
+      "bob": 2.0
+    },
+    "error": {
+      "tint": "0xff6666",
+      "shake": 1.6,
+      "bob": 0.0
+    }
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.55,
+    "role": "songjiang",
+    "pattern": "/static/themes/liangshan/audio/state_{state}.mp3",
+    "states": {
+      "idle": {
+        "loop": true,
+        "volume": 0.7
+      },
+      "writing": {
+        "loop": true,
+        "volume": 0.8
+      },
+      "researching": {
+        "loop": true,
+        "volume": 0.8
+      },
+      "executing": {
+        "loop": true,
+        "volume": 0.8
+      },
+      "syncing": {
+        "loop": true,
+        "volume": 0.9
+      },
+      "error": {
+        "loop": true,
+        "volume": 0.9
+      }
+    },
+    "roles": {
+      "songjiang": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          }
+        }
+      },
+      "wuyong": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          },
+          "writing": {
+            "mp3": "/static/themes/liangshan/audio/state_writing.mp3",
+            "loop": true,
+            "volume": 0.8
+          }
+        }
+      },
+      "sunerniang": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          },
+          "researching": {
+            "mp3": "/static/themes/liangshan/audio/state_researching.mp3",
+            "loop": true,
+            "volume": 0.8
+          }
+        }
+      },
+      "wusong": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          },
+          "executing": {
+            "mp3": "/static/themes/liangshan/audio/state_executing.mp3",
+            "loop": true,
+            "volume": 0.8
+          }
+        }
+      },
+      "linchong": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          },
+          "syncing": {
+            "mp3": "/static/themes/liangshan/audio/state_syncing.mp3",
+            "loop": true,
+            "volume": 0.9
+          }
+        }
+      },
+      "luzhishen": {
+        "states": {
+          "idle": {
+            "mp3": "/static/themes/liangshan/audio/state_idle.mp3",
+            "loop": true,
+            "volume": 0.7
+          },
+          "error": {
+            "mp3": "/static/themes/liangshan/audio/state_error.mp3",
+            "loop": true,
+            "volume": 0.9
+          }
+        }
+      }
+    }
+  },
+  "objects": [
+    {
+      "type": "animated",
+      "key": "flag",
+      "x": 800,
+      "y": 120,
+      "scale": 0.78,
+      "origin": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "depth": 1300,
+      "clickText": "替天行道"
+    },
+    {
+      "type": "animated",
+      "key": "lantern_1",
+      "x": 555,
+      "y": 56,
+      "scale": 0.54,
+      "origin": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "depth": 900,
+      "clickText": "灯火长明"
+    },
+    {
+      "type": "animated",
+      "key": "lantern_2",
+      "x": 725,
+      "y": 56,
+      "scale": 0.54,
+      "origin": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "depth": 900,
+      "clickText": "灯火长明"
+    },
+    {
+      "type": "animated",
+      "key": "red_candle",
+      "x": 500,
+      "y": 250,
+      "scale": 0.18,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1300,
+      "clickText": "红烛照堂"
+    },
+    {
+      "type": "animated",
+      "key": "fire_pit",
+      "instanceId": "Fire pit_00",
+      "x": 470,
+      "y": 350,
+      "scale": 0.7,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1300,
+      "clickText": "火盆暖堂"
+    },
+    {
+      "type": "animated",
+      "key": "standing_lamp_shen",
+      "instanceId": "Standing lamp_shen_00",
+      "x": 382,
+      "y": 350,
+      "scale": 0.6,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1280,
+      "clickText": "神灯映堂"
+    },
+    {
+      "type": "animated",
+      "key": "standing_lamp_yi",
+      "instanceId": "Standing lamp_yi_00",
+      "x": 116,
+      "y": 350,
+      "scale": 0.7,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1280,
+      "clickText": "义灯映堂"
+    },
+    {
+      "type": "animated",
+      "key": "standing_lamp_yong",
+      "instanceId": "Standing lamp_yong_00",
+      "x": 900,
+      "y": 350,
+      "scale": 0.6,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1280,
+      "clickText": "勇灯映堂"
+    },
+    {
+      "type": "animated",
+      "key": "standing_lamp_zhong",
+      "instanceId": "Standing lamp_zhong_00",
+      "x": 1200,
+      "y": 350,
+      "scale": 0.7,
+      "origin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "depth": 1280,
+      "clickText": "忠灯映堂"
+    }
+  ],
+  "includes": {
+    "dialogues": "/static/themes/liangshan/theme-dialogues.json",
+    "mainSceneEvents": "/static/themes/liangshan/theme-main-scene-events.json"
+  }
+}
