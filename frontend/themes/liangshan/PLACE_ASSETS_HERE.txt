@@ -1,0 +1,70 @@
+Brotherhood-UI asset replacement guide
+
+This file is auto-generated from:
+- frontend/themes/liangshan/asset-manifest.json
+
+Use this fixed workflow every time you replace art:
+
+1. Overwrite the target file in-place with the same filename.
+2. Run: `python asset_delivery_doctor.py`
+3. Open `docs/asset-status.md` and read the generated status board.
+4. Run: `python docs_consistency_doctor.py`
+5. Run: `python check_theme_consistency.py`
+6. If you replaced a spritesheet and its frame size / frame count changed, sync `theme.json` again.
+
+Current scene layout
+
+- Main scene props: `frontend/themes/liangshan/props/main/`
+- Main scene hero spritesheets: `frontend/themes/liangshan/`
+- Subscene backgrounds: `frontend/themes/liangshan/subscenes/<scene>/bg.png`
+- Subscene props: `frontend/themes/liangshan/subscenes/<scene>/props/`
+- State audio: `frontend/themes/liangshan/audio/`
+
+Current placeholder files
+
+- `wuyong_idle-spritesheet.png`
+- `wuyong_walking-spritesheet.png`
+- `sunerniang_idle-spritesheet.png`
+- `sunerniang_walking-spritesheet.png`
+- `wusong_idle-spritesheet.png`
+- `wusong_walking-spritesheet.png`
+- `linchong_idle-spritesheet.png`
+- `linchong_walking-spritesheet.png`
+- `luzhishen_idle-spritesheet.png`
+- `luzhishen_walking-spritesheet.png`
+- `subscenes/sunerniang_researching/bg.png`
+- `subscenes/wuyong_writing/bg.png`
+- `subscenes/wusong_executing/bg.png`
+- `subscenes/linchong_syncing/bg.png`
+- `subscenes/luzhishen_error/bg.png`
+
+What can usually be replaced directly
+
+- Subscene `bg.png` files
+- Props under `props/main/`
+- Props under `subscenes/<scene>/props/`
+
+What usually needs a theme sync review after replacement
+
+- Any `*_idle-spritesheet.png`
+- Any `*_walking-spritesheet.png`
+- Any support-hero working-state spritesheet
+
+Audio naming
+
+- Do not use the old `songjiang_*.mp3` naming anymore.
+- Use the fixed state-based names described in:
+  `frontend/themes/liangshan/audio/PLACE_AUDIO_HERE.txt`
+
+Recommended sprite sync entrypoints
+
+- GUI: `launch_sync_agent_theme_gui.bat`
+- CLI: `python sync_agent_theme.py --gui`
+
+Recommended final checks before commit
+
+- `python generate_asset_docs.py`
+- `python asset_delivery_doctor.py`
+- `docs/asset-status.md`
+- `python docs_consistency_doctor.py`
+- `python check_theme_consistency.py`
